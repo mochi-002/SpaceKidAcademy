@@ -24,7 +24,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 999;
 }
 
 .navbar-left {
@@ -119,6 +119,52 @@ body {
     width: 100%;
     height: 3px;
     opacity: 0.7;
+}
+
+.dropdown {
+    display: none;
+    width: 120px;
+    height: fit-content;
+    background-color: #F2E0DC;
+    color: rgb(46, 52, 65);
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    z-index: 1000;
+    text-align: center;
+    position: absolute;
+    left: 10%;
+    top: 100%;
+    margin-top: 15px;
+}
+
+.blog-link:focus+.dropdown {
+    display: block;
+}
+
+.blog-item {
+    position: relative;
+}
+
+.drop_p {
+    position: relative;
+    display: inline-block;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.drop_p::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #000;
+    transition: width 0.3s ease;
+}
+
+.drop_p:hover::after {
+    width: 100%;
 }
 
 /* ----------------------------------------------HOME------------------------------------------- */
